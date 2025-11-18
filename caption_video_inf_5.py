@@ -15,7 +15,7 @@ from ov_florence2_helper import OVFlorence2Model
 # CPU - 6-7 sec
 # AUTO - 6-7 sec
 
-device_value = 'AUTO'
+device_value = 'GPU'
 model_path = "Florence-2-base-ft"
 prompt = "<CAPTION>"
 
